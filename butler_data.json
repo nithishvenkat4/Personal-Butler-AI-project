@@ -1,0 +1,53 @@
+{
+    "notes": {
+        "pinned": [
+            {
+                "text": "Jog",
+                "reminder": null
+            }
+        ],
+        "daily": []
+    },
+    "transactions": [
+        {
+            "Category": "Stationary",
+            "Amount": 2000.0,
+            "Type": "spent"
+        },
+        {
+            "Category": "Salary",
+            "Amount": 100000.0,
+            "Type": "recieved"
+        },
+        {
+            "amount": 100000.0,
+            "type": "credit",
+            "category": "General",
+            "date": "2025-09-20"
+        },
+        {
+            "amount": 1000.0,
+            "type": "debit",
+            "category": "Books",
+            "date": "2025-09-20"
+        },
+        {
+            "amount": 1000.0,
+            "type": "credit",
+            "category": "Pocket Money",
+            "date": "2025-09-21"
+        },
+        {
+            "amount": 5001.0,
+            "type": "debit",
+            "category": "Dress",
+            "date": "2025-09-21"
+        }
+    ],
+    "last_reset_date": "2025-09-21",
+    "diet_goals": {
+        "calories": 2000.0,
+        "protein": 75.0,
+        "fiber": 30.0
+    }
+}

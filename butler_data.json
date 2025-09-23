@@ -42,9 +42,21 @@
             "type": "debit",
             "category": "Dress",
             "date": "2025-09-21"
+        },
+        {
+            "amount": 100000.0,
+            "type": "credit",
+            "category": "Pocketmoney",
+            "date": "2025-09-23"
+        },
+        {
+            "amount": 100000.0,
+            "type": "debit",
+            "category": "Spendings",
+            "date": "2025-09-23"
         }
     ],
-    "last_reset_date": "2025-09-21",
+    "last_reset_date": "2025-09-23",
     "diet_goals": {
         "calories": 2000.0,
         "protein": 75.0,
